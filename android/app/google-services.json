@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "219476480978",
+    "project_id": "safety-app-96975",
+    "storage_bucket": "safety-app-96975.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219476480978:android:6e6ff78eb7cd27c85d2e0b",
+        "android_client_info": {
+          "package_name": "com.example.smart_community_marks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALF5vhUlJZveFK2RkPuGn046Z_QEB7cN8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
